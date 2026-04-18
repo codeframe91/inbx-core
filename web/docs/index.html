@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+
+<head>
+    <title>inbx API Documentation</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark">
+    <style>
+        html,
+        body { background: Canvas; }
+    </style>
+</head>
+
+<body>
+    <div id="app"></div>
+    <script src="https://cdn.jsdelivr.net/npm/@scalar/api-reference"></script>
+    <script>
+        Scalar.createApiReference('#app', {
+            url: '/openapi.yaml',
+            // Avoid CORS issues
+            proxyUrl: 'https://proxy.scalar.com',
+            theme: 'system',
+        })
+    </script>
+</body>
+
+</html>
